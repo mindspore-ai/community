@@ -40,6 +40,7 @@ Trusted AI 聚焦于人工智能领域的模型、数据可信技术，致力于
 * 郭琦[@guoqi1024](https://atomgit.com/guoqi1024), *guoqi5@huawei.com*，MindSpore Security
 * 韩志斌[@ZhibinHan](https://atomgit.com/ZhibinHan), *hanzhibin1@huawei.com*，MindSpore Security，Trusted AI
 * 张银霞[@zhangyinxia](https://atomgit.com/zhangyinxia), *zhangyinxia@huawei.com*，MindSpore Security
+* 郭志建[@guozhijian](https://atomgit.com/jonyguo), *guozhijian@huawei.com*，MindSpore Security
 * 方文仪[@fangwenyi1](https://atomgit.com/fangwenyi1), *fangwenyi@huawei.com*，MindSpore Security
 * 刘崇鸣[@liuchongming74](https://atomgit.com/liuchongming74), *liuchongming1@huawei.com*，MindSpore Security
 * 张兆创[@tronzhang](https://atomgit.com/tronzhang), *zhangzhaochuang@huawei.com*，MindSpore Security
