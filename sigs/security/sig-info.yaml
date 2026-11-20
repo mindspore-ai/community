@@ -35,6 +35,10 @@ repositories:
     name: zhangyinxia
     organization: Huawei
     email: zhangyinxia@huawei.com
+  - atomgit_id: jonyguo
+    name: guozhijian
+    organization: Huawei
+    email: guozhijian@huawei.com
   - atomgit_id: fangwenyi1
     name: fangwenyi
     organization: Huawei
