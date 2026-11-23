@@ -1484,3 +1484,134 @@ dvm:
     handler: looop5
     milestone: B-SIG-AKG
     schName: pybind11
+
+hyper-parallel:
+  numpy:
+    cpeName: numpy
+    version: ">=1.26.0,<3.0.0"
+    url: https://www.numpy.org
+    language: Python
+    license: BSD 3-Clause License
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: numpy
+
+  torchdata:
+    cpeName: torchdata
+    version: ">=0.10.0"
+    url: https://github.com/pytorch/data
+    language: Python
+    license: BSD 3-Clause License
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: torchdata
+
+  PyYAML:
+    cpeName: PyYAML
+    version: ">=6.0.1"
+    url: https://pyyaml.org/
+    language: Python
+    license: MIT License
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: PyYAML
+
+  pybind11:
+    cpeName: pybind11
+    version: ">= 2.12.0"
+    url: https://github.com/pybind/pybind11/
+    language: C++
+    license: BSD 3-Clause License
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: pybind11
+
+  datasets:
+    cpeName: datasets
+    version: ">= 2.21.0"
+    url: https://github.com/huggingface/datasets
+    language: Python
+    license: Apache License V2.0
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: datasets
+
+  psutil:
+    cpeName: psutil
+    version: ">= 5.9.6"
+    url: https://github.com/giampaolo/psutil
+    language: Python
+    license: BSD 3-Clause License
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: psutil
+
+  tqdm:
+    cpeName: tqdm
+    version: ">= 4.62.1"
+    url: https://tqdm.github.io/
+    language: Python
+    license: MIT License & Mozilla Public License (MPL) V2.0
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: tqdm
+
+  transformers:
+    cpeName: transformers
+    version: ">=5.11.0"
+    url: https://huggingface.co/docs/transformers
+    language: Python
+    license: Apache License V2.0
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: transformers
+
+  safetensors:
+    cpeName: safetensors
+    version: ">=0.4.3"
+    url: https://github.com/huggingface/safetensors
+    language: Python
+    license: Apache License V2.0
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: safetensors
+
+  huggingface-hub:
+    cpeName: huggingface-hub
+    version: ">=1.5.0"
+    url: https://github.com/huggingface/huggingface_hub
+    language: Python
+    license: Apache License V2.0
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: huggingface-hub
+
+  tokenizers:
+    cpeName: tokenizers
+    version: ">=0.22.1"
+    url: https://huggingface.co/docs/tokenizers
+    language: Python
+    license: Apache License V2.0
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: tokenizers
+
+  einops:
+    cpeName: einops
+    version: ">=0.1.0"
+    url: https://github.com/arogozhnikov/einops
+    language: Python
+    license: MIT License
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: einops
+
+  packaging:
+    cpeName: packaging
+    version: ">=22.0"
+    url: https://github.com/pypa/packaging
+    language: Python
+    license: BSD 3-Clause License
+    handler: liuchongming74
+    milestone: B-SIG-Parallel
+    schName: packaging
