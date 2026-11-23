@@ -48,3 +48,7 @@ others:
 dvm:
   version:
     - master
+
+hyper-parallel:
+  version:
+    - master
