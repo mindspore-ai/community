@@ -14,7 +14,7 @@ mindspore:
     language: C/C++
     license: Apache License V2.0
     url: https://github.com/oneapi-src/oneDNN
-    handler: zuochuanyong
+    handler: wang-ziqi-code
     milestone: B-SIG-InnerDelivery
     schName: mkl_dnn
   flatbuffers:
