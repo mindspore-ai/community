@@ -959,15 +959,6 @@ mindformers:
     handler: Lin-Bert
     milestone: B-SIG-MindFormers-Train
     schName: rouge_chinese
-  nltk:
-    cpeName: nltk
-    version: "3.9.1"
-    language: Python
-    license: Apache License V2.0
-    url: https://www.nltk.org/
-    handler: Lin-Bert
-    milestone: B-SIG-MindFormers-Train
-    schName: nltk
   mindpet:
     cpeName: mindpet
     version: "1.0.4"
