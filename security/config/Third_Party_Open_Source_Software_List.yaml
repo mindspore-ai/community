@@ -979,7 +979,7 @@ mindformers:
     schName: opencv-python-headless
   pyarrow:
     cpeName: pyarrow
-    version: "19.0.0"
+    version: "25.0.1"
     language: Python
     license: Apache License V2.0
     url: https://arrow.apache.org/
@@ -988,7 +988,7 @@ mindformers:
     schName: pyarrow
   tokenizers:
     cpeName: tokenizers
-    version: "0.21.0"
+    version: ">= 0.22.0,<= 0.23.0"
     language: Python
     license: Apache License V2.0
     url: https://huggingface.co/docs/tokenizers
@@ -1006,7 +1006,7 @@ mindformers:
     schName: astunparse
   numpy:
     cpeName: numpy
-    version: "1.26.4"
+    version: "< 2.0.0"
     language: Python
     license: BSD 3-Clause License
     url: https://numpy.org/
@@ -1015,7 +1015,7 @@ mindformers:
     schName: numpy
   datasets:
     cpeName: datasets
-    version: ">= 4.0.0"
+    version: ">= 5.0.1"
     language: Python
     license: Apache License V2.0
     url: https://github.com/huggingface/datasets
@@ -1033,7 +1033,7 @@ mindformers:
     schName: tiktoken
   jinja2:
     cpeName: jinja2
-    version: "3.1.6"
+    version: ">= 3.1.6"
     language: Python
     license: BSD 3-Clause License
     url: https://jinja.palletsprojects.com
@@ -1051,7 +1051,7 @@ mindformers:
     schName: setproctitle
   deprecated:
     cpeName: deprecated
-    version: "1.2.18"
+    version: ">= 1.2.0"
     language: Python
     license: MIT License
     url: https://github.com/tantale/deprecated
@@ -1087,13 +1087,22 @@ mindformers:
     schName: pybind11
   transformers:
     cpeName: transformers
-    version: "4.57.1"
+    version: ">= 5.3.0"
     language: Python
     license: Apache License V2.0
     url: https://huggingface.co/docs/transformers
     handler: Lin-Bert
     milestone: B-SIG-MindFormers-Train
     schName: transformers
+  pandas:
+    cpeName: pandas
+    version: "2.2.3"
+    language: Python
+    license: BSD 3-Clause License
+    url: https://pandas.pydata.org/
+    handler: Lin-Bert
+    milestone: B-SIG-MindFormers-Train
+    schName: pandas
 
 others:
   gensim:
