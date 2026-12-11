@@ -15,8 +15,8 @@ mindspore-lite:
 mindformers:
   version:
     - master
-    - r1.8.0
-    - r1.9.0
+    - r2.0.0
+    - r2.1.0
 akg:
   version:
     - master
