@@ -1,0 +1,43 @@
+name: DVM
+description: MindSpore DVM SIG 专注于 AI 算子的实时编译与融合优化，依托 DVM（Device Virtual Machine）的微秒级编译能力，提升动态形状和即时执行（Eager）场景下融合算子的执行效率。SIG 致力于打造高效易用的算子编译与执行框架，推动 DVM 在 MindSpore、TorchNPU 等框架中的集成与应用，并为科研人员、高校师生和开发者提供技术交流、实践分享与协作开发的平台。
+description_en: The MindSpore DVM SIG develops Device Virtual Machine (DVM), a compiler and runtime that uses microsecond-scale compilation to accelerate fused AI operators for dynamic shapes and eager execution. The group works with frameworks such as MindSpore and TorchNPU to make DVM easy to use and brings researchers, educators, students, and developers together to share experience and contribute to the project.
+mailing_list: dev@mindspore.cn
+maintainers:
+- atomgit_id: "gaoxiong1"
+  name: gaoxiong
+  organization: Huawei
+  email: "xiong.gao@huawei.com"
+- atomgit_id: "ginfung"
+  name: yujianfeng
+  organization: Huawei
+  email: "yujianfeng5@huawei.com"
+repositories:
+- repo:
+  - mindspore/dvm
+  repo_admin:
+  - atomgit_id: "gaoxiong1"
+    name: gaoxiong
+    organization: Huawei
+    email: "xiong.gao@huawei.com"
+  - atomgit_id: "ginfung"
+    name: yujianfeng
+    organization: Huawei
+    email: "yujianfeng5@huawei.com"
+  committers:
+  - atomgit_id: "hbhb_bin"
+    name: hubin
+    organization: Huawei
+    email: "hubin79@huawei.com"
+  contributors:
+  - atomgit_id: "SorryNaCN"
+    name: huangchengnuo
+    organization: Huawei
+    email: "huangchengnuo1@huawei.com"
+  - atomgit_id: "looop5"
+    name: xuhui
+    organization: Huawei
+    email: "xuhui78@huawei.com"
+  - atomgit_id: "propathee"
+    name: shaoshengqi
+    organization: Huawei
+    email: "shaoshengqi@huawei.com"
